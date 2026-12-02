@@ -1,9 +1,24 @@
-function checkAge (age){
-    if (age >= 18){
-        return 'You are eligible'
-    } 
-    else{
-        return 'You are not eligible'
-    }
+function getMonthName(number) {
+  const months = [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ];
+
+  if (number >= 1 && number <= 12) {
+    return months[number - 1];
+  } else {
+    return "Invalid Month";
+  }
 }
-console.log (checkAge (18))
+
+module.exports = getMonthName;
